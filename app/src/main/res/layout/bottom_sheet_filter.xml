@@ -1,0 +1,141 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:background="@drawable/rounded_top_background">
+
+    <!-- Header -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="center_vertical"
+        android:paddingHorizontal="20dp"
+        android:paddingTop="20dp"
+        android:paddingBottom="16dp">
+
+        <ImageView
+            android:layout_width="24dp"
+            android:layout_height="24dp"
+            android:src="@drawable/ic_filter"
+            app:tint="?attr/colorPrimary"
+            android:contentDescription="@string/filter_devices" />
+
+        <TextView
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="@string/filter_devices"
+            android:textColor="?attr/colorOnSurface"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:layout_marginStart="12dp" />
+
+        <ImageButton
+            android:id="@+id/btn_close_filter"
+            android:layout_width="32dp"
+            android:layout_height="32dp"
+            android:background="@drawable/circle_ripple_background"
+            android:src="@drawable/ic_close"
+            app:tint="?attr/colorOnSurface"
+            android:alpha="0.7"
+            android:contentDescription="@string/cancel" />
+    </LinearLayout>
+
+    <!-- Divider -->
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="1dp"
+        android:background="?attr/colorOnSurface"
+        android:alpha="0.1" />
+
+    <!-- Description Text -->
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="@string/select_devices_to_display"
+        android:textColor="?attr/colorOnSurface"
+        android:alpha="0.7"
+        android:textSize="14sp"
+        android:paddingHorizontal="20dp"
+        android:paddingTop="16dp"
+        android:paddingBottom="12dp" />
+
+    <!-- Radio Options with improved spacing -->
+    <RadioGroup
+        android:id="@+id/radio_group_filter"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:paddingHorizontal="20dp">
+
+        <!-- All Devices -->
+        <RadioButton
+            android:id="@+id/radio_all"
+            android:layout_width="match_parent"
+            android:layout_height="56dp"
+            android:text="@string/all_devices"
+            android:textColor="?attr/colorOnSurface"
+            android:textSize="16sp"
+            android:paddingStart="16dp"
+            android:layout_marginBottom="8dp"
+            android:background="@drawable/radio_background"
+            android:button="@drawable/simple_radio_button"
+            android:paddingEnd="16dp"/>
+
+        <!-- Online Devices -->
+        <RadioButton
+            android:id="@+id/radio_online"
+            android:layout_width="match_parent"
+            android:layout_height="56dp"
+            android:text="@string/online_devices"
+            android:textColor="?attr/colorOnSurface"
+            android:textSize="16sp"
+            android:paddingStart="16dp"
+            android:layout_marginVertical="8dp"
+            android:background="@drawable/radio_background"
+            android:button="@drawable/simple_radio_button"
+            android:paddingEnd="16dp"/>
+
+        <!-- Offline Devices -->
+        <RadioButton
+            android:id="@+id/radio_offline"
+            android:layout_width="match_parent"
+            android:layout_height="56dp"
+            android:text="@string/offline_devices"
+            android:textColor="?attr/colorOnSurface"
+            android:textSize="16sp"
+            android:paddingStart="16dp"
+            android:layout_marginTop="8dp"
+            android:background="@drawable/radio_background"
+            android:button="@drawable/simple_radio_button"
+            android:paddingEnd="16dp"/>
+    </RadioGroup>
+
+    <!-- Apply Button -->
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/btn_apply_filter"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginHorizontal="20dp"
+        android:layout_marginTop="20dp"
+        android:layout_marginBottom="16dp"
+        android:paddingVertical="12dp"
+        android:text="@string/apply_filter"
+        android:textColor="@color/white"
+        android:backgroundTint="?attr/colorPrimary"
+        app:cornerRadius="8dp"
+        app:iconTint="@color/white"
+        app:icon="@drawable/ic_check"
+        app:iconGravity="textStart" />
+
+    <!-- Bottom Handle -->
+    <View
+        android:layout_width="32dp"
+        android:layout_height="4dp"
+        android:layout_gravity="center_horizontal"
+        android:layout_marginBottom="8dp"
+        android:background="@drawable/bottom_sheet_handle" />
+</LinearLayout>

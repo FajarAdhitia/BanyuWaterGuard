@@ -1,0 +1,489 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Banyu</string>
+    <string name="title_home">Banyu</string>
+    <string name="title_dashboard">Dasbor</string>
+    <string name="title_notifications">Notifikasi</string>
+    <string name="title_profile">Profil</string>
+    <string name="title_settings">Pengaturan</string>
+    <string name="unknown">Tidak Diketahui</string>
+
+    <!-- Status perangkat -->
+    <string name="online">Daring</string>
+    <string name="offline">Luring</string>
+    <string name="notifications">Notifikasi</string>
+
+    <!-- Konfigurasi WiFi -->
+    <string name="configure_wifi">Konfigurasi WiFi</string>
+    <string name="search_for_device">Cari Perangkat</string>
+
+    <!-- Tombol dan navigasi -->
+    <string name="refresh">Segarkan</string>
+    <string name="back">Kembali</string>
+    <string name="release_device">Lepaskan Perangkat</string>
+    <string name="cancel">Batal</string>
+    <string name="sign_out_confirmation">Apakah Anda yakin ingin keluar?</string>
+    <string name="yes">Ya</string>
+
+    <!-- Tampilan detail perangkat -->
+    <string name="temperature">Suhu</string>
+    <string name="last_updated">Terakhir diperbarui: %1$s</string>
+
+    <!-- Pesan konfirmasi -->
+    <string name="release_confirmation_title">Lepaskan Perangkat</string>
+    <string name="release_confirmation_message">Apakah Anda yakin ingin melepaskan \"%1$s\" dari akun Anda? Anda tidak akan dapat memantau perangkat ini sampai Anda menghubungkannya kembali.</string>
+    <string name="device_released">Perangkat berhasil dilepaskan</string>
+
+    <!-- Pesan informasi -->
+    <string name="searching_ap_mode">Mencari perangkat dalam mode Titik Akses (AP)…</string>
+    <string name="status_refreshed">Status diperbarui</string>
+
+    <!-- Pesan error -->
+    <string name="error_chart_display">Gagal menampilkan grafik: %1$s</string>
+    <string name="not_enough_data">Data tidak cukup untuk prediksi. Dibutuhkan minimal 8 titik data.</string>
+    <string name="error_prediction">Terjadi kesalahan saat menghasilkan prediksi: %1$s</string>
+    <string name="user_not_authenticated">Pengguna belum masuk</string>
+    <string name="device_not_found">Perangkat tidak ditemukan dalam basis data</string>
+    <string name="empty_device_id">Tidak dapat menyimpan riwayat: ID perangkat kosong</string>
+
+    <string name="hello_blank_fragment">Halo fragmen kosong</string>
+    <string name="title_device_detail">Detail Perangkat</string>
+    <string name="title_scan_device">Pindai Perangkat</string>
+    <string name="title_wifi_setup">Pengaturan WiFi</string>
+    <string name="add_device">Tambah</string>
+    <string name="no_devices">Tidak Ada Perangkat Terhubung</string>
+    <string name="sign_in_required">Silakan Masuk Terlebih Dahulu</string>
+    <string name="sign_in_with_google">Masuk dengan Google</string>
+
+    <string name="user_photo">Foto Pengguna</string>
+    <string name="account_info">Informasi Akun</string>
+    <string name="account_type_google">Akun Google</string>
+    <string name="login_benefit_message">Masuk untuk mengelola perangkat BanyuWaterGuard Anda, melihat data sensor, dan menerima notifikasi.</string>
+    <string name="sign_out">Keluar</string>
+    <string name="default_web_client_id">Alamat IP</string>
+    <string name="prediction_not_enough_data">Data historis belum mencukupi untuk prediksi. Dibutuhkan minimal 8 data.</string>
+    <string name="prediction_not_available">Belum ada hasil prediksi tersedia</string>
+
+    <!-- Status notifikasi -->
+    <string name="device_offline">Perangkat sedang luring. Pastikan perangkat terhubung ke listrik.</string>
+    <string name="device_no_wifi">Perangkat aktif tetapi tidak terhubung ke WiFi. Klik \"Konfigurasi WiFi\" untuk menyambungkan.</string>
+    <string name="device_ap_mode">Perangkat dalam mode Titik Akses. Klik \"Konfigurasi WiFi\" untuk menyambungkan ke jaringan.</string>
+
+    <!-- Dialog konfirmasi -->
+    <string name="unlink_device_title">Lepaskan Perangkat</string>
+    <string name="unlink_device_message">Apakah Anda yakin ingin melepaskan \"%1$s\" dari akun Anda? Anda tidak akan dapat memantau perangkat ini sampai Anda menghubungkannya kembali.</string>
+    <string name="unlink">Lepaskan</string>
+    <string name="device_unlinked">Perangkat berhasil dilepaskan</string>
+
+    <!-- Status pembaruan -->
+    <string name="status_updated">Status diperbarui</string>
+
+    <!-- Pesan kesalahan -->
+    <string name="chart_error">Gagal menampilkan grafik: %1$s</string>
+    <string name="default_notification_channel_id">1123</string>
+
+    <!-- string layout profile -->
+    <string name="statistics">Statistik</string>
+    <string name="devices">Perangkat</string>
+    <string name="alerts">Peringatan</string>
+    <string name="offline_devices">Perangkat Luring</string>
+    <string name="google_sign_in">Masuk dengan Google</string>
+    <string name="join_date">Tanggal bergabung</string>
+    <string name="joined_date_format">Bergabung: %1$s</string>
+    <string name="terms">Persyaratan</string>
+    <string name="go_to_terms">Buka persyaratan</string>
+    <string name="privacy">Privasi</string>
+    <string name="go_to_privacy">Buka privasi</string>
+    <string name="go_to_notifications">Buka notifikasi</string>
+    <string name="error_loading_user_profile">Gagal memuat profil pengguna: %1$s</string>
+    <string name="sign_in_success">Berhasil masuk</string>
+    <string name="sign_in_failed">Gagal masuk</string>
+    <string name="sign_in_error">Terjadi kesalahan saat masuk: %1$s</string>
+    <string name="error_sign_out">Terjadi kesalahan saat keluar: %1$s</string>
+    <string name="signed_out_successfully">Berhasil keluar</string>
+    <string name="notification_permission_required">Izin notifikasi diperlukan untuk pemberitahuan penting</string>
+    <string name="error_starting_sign_in">Tidak dapat memulai proses masuk: %1$s</string>
+    <string name="sign_in_cancelled">Sign in dibatalkan oleh pengguna</string>
+    <string name="network_error">Terjadi kesalahan jaringan</string>
+    <string name="invalid_account">Akun tidak valid</string>
+    <string name="internal_error">Terjadi kesalahan internal Google Play Services</string>
+    <string name="developer_error">Kesalahan konfigurasi: SHA-1 Hapus semua penyimpanan aplikasi BANYU terlebih dahulu</string>
+    <string name="sign_in_error_code">Terjadi kesalahan sign in: kode %1$d</string>
+    <string name="location_permission_title">Izin Lokasi Diperlukan</string>
+    <string name="location_permission_message">Aplikasi ini memerlukan akses ke lokasi Anda untuk menunjukkan perangkat terdekat dan memberikan rekomendasi yang akurat berdasarkan lokasi Anda.</string>
+    <string name="location_permission_required">Izin lokasi diperlukan untuk fitur ini bekerja dengan baik.</string>
+
+    <!-- Home Fragment -->
+    <string name="status_overview">Ikhtisar Status</string>
+    <string name="active_devices">Perangkat Aktif</string>
+    <string name="my_devices">Perangkat Saya</string>
+    <string name="filter_devices">Filter perangkat</string>
+    <string name="tap_add_device">Ketuk tombol + di bawah untuk menambahkan perangkat pertama Anda</string>
+    <string name="loading_timeout">Waktu pengambilan data habis. Silakan coba lagi.</string>
+    <string name="error_loading_devices">Gagal memuat perangkat: %1$s</string>
+    <string name="login_required_devices">Anda perlu login untuk melihat perangkat</string>
+    <string name="filter_applied">Filter: %1$s</string>
+    <string name="error_refreshing_devices">Gagal memperbarui status perangkat</string>
+
+    <!-- Device items -->
+    <string name="device_options">Opsi perangkat</string>
+    <string name="location">Lokasi</string>
+    <string name="ph">p-H</string>
+    <string name="ppm">ppm</string>
+
+    <!-- Device detail -->
+    <string name="ap_mode">Mode AP</string>
+    <string name="no_wifi">Tidak Ada WiFi</string>
+    <string name="just_now">baru saja</string>
+    <string name="minutes_ago">%d menit lalu</string>
+    <string name="hours_ago">%d jam lalu</string>
+    <string name="days_ago">%d hari lalu</string>
+    <string name="last_updated_with_time">Terakhir diperbarui: %1$s (%2$s)</string>
+    <string name="never_updated">Belum pernah diperbarui</string>
+    <string name="mcu_wifi_detected">WiFi MCU Terdeteksi</string>
+    <string name="mcu_wifi_connect_prompt">WiFi MCU \'%1$s\' terdeteksi tetapi Anda belum terhubung. Silakan hubungkan perangkat Anda ke WiFi MCU melalui pengaturan WiFi untuk melanjutkan konfigurasi.</string>
+    <string name="open_settings">Buka Pengaturan</string>
+    <string name="updating_status">Memperbarui status...</string>
+    <string name="detecting_mcu_wifi">Mencoba mendeteksi WiFi MCU...</string>
+    <string name="prediction_for_time">Prediksi untuk %1$s (3 jam ke depan)</string>
+    <string name="unknown_error">Kesalahan tidak diketahui</string>
+    <string name="error_with_message">Error: %1$s</string>
+    <string name="prediction_starting">Memulai prediksi...</string>
+    <string name="prediction_in_progress">Sedang memproses prediksi...</string>
+    <string name="prediction_success">Prediksi berhasil diperbarui</string>
+    <string name="prediction_error">Gagal membuat prediksi: %1$s</string>
+    <string name="error_loading_history">Gagal memuat data riwayat: %1$s</string>
+    <string name="error_refreshing_status">Gagal menyegarkan status</string>
+    <string name="error_unlinking_device">Gagal melepaskan perangkat: %1$s</string>
+    <string name="device_must_be_online_for_prediction">Perangkat harus online untuk membuat prediksi</string>
+    <string name="no_recent_prediction">Tidak ada prediksi terbaru</string>
+
+
+    <!-- Status updates (no snackbar) -->
+    <string name="feedback_device_released">Perangkat berhasil dilepaskan</string>
+
+    <!-- Settings Fragment -->
+    <string name="app_settings">Pengaturan Aplikasi</string>
+    <string name="language">Bahasa</string>
+    <string name="english">Bahasa Inggris</string>
+    <string name="change_language">Ubah bahasa</string>
+    <string name="manage_notification_settings">Kelola pengaturan notifikasi</string>
+    <string name="dark_mode">Mode Gelap</string>
+    <string name="use_dark_theme">Gunakan tema gelap</string>
+    <string name="help_and_support">Hubungi Dukungan</string>
+    <string name="help">Bantuan</string>
+    <string name="help_center">Pusat Bantuan</string>
+    <string name="go_to_help_center">Buka pusat bantuan</string>
+    <string name="support">Dukungan</string>
+    <string name="contact_support">Hubungi Dukungan</string>
+    <string name="about">Tentang</string>
+    <string name="app_version">Versi Aplikasi</string>
+    <string name="language_changed_success">Bahasa berhasil diubah</string>
+    <string name="error_cannot_open_link">Tidak dapat membuka tautan</string>
+    <string name="error_cannot_open_email">Tidak dapat membuka aplikasi email</string>
+    <string name="error_getting_app_version">Terjadi kesalahan saat mengambil versi aplikasi</string>
+    <string name="shimmer_visibility_changed">Tampilan shimmer berubah menjadi: %1$s</string>
+    <string name="error_toggling_shimmer">Terjadi kesalahan saat mengalihkan shimmer</string>
+    <string name="error_showing_snackbar">Terjadi kesalahan saat menampilkan snackbar: %1$s</string>
+    <string name="error_opening_url">Tidak dapat membuka URL: %1$s</string>
+    <string name="error_launching_email">Tidak dapat membuka aplikasi email</string>
+    <string name="error_loading_settings_log">Terjadi kesalahan saat memuat pengaturan</string>
+    <string name="error_notification_settings_log">Terjadi kesalahan saat memperbarui pengaturan notifikasi</string>
+    <string name="error_dark_mode_settings_log">Terjadi kesalahan saat memperbarui pengaturan mode gelap</string>
+    <string name="error_language_update_log">Terjadi kesalahan saat memperbarui bahasa</string>
+    <string name="please_disable_notifications">Silahkan matikan notifikasi aplikasi di pengaturan sistem</string>
+    <string name="error_cannot_open_settings">Tidak dapat membuka pengaturan notifikasi. Silakan buka pengaturan perangkat secara manual.</string>
+    <string name="change_notification_settings">Ubah pengaturan notifikasi</string>
+
+    <!-- Device Detail -->
+    <string name="tds">TDS</string>
+    <string name="historical_data">Riwayat Data</string>
+    <string name="no_historical_data">Belum ada data riwayat. Data disimpan otomatis setiap 2 menit.</string>
+    <string name="prediction_title">Prediksi</string>
+    <string name="predict_now">PREDIKSI SEKARANG</string>
+    <string name="current_readings">Pembacaan Terkini</string>
+
+    <!-- Configure Device Screen -->
+    <string name="title_configure_device">Konfigurasi Perangkat</string>
+    <string name="device_id_label">ID Perangkat</string>
+    <string name="configuration_details">Detail Konfigurasi</string>
+    <string name="device_name_hint">Nama Perangkat (mis. Kolam Ikan 1)</string>
+    <string name="configuration_info">Masukkan nama deskriptif dan lokasi untuk memudahkan identifikasi perangkat ini di dasbor Anda.</string>
+    <string name="register_device">Daftarkan Perangkat</string>
+    <string name="registration_success">Perangkat berhasil didaftarkan</string>
+    <string name="registration_error">Gagal mendaftarkan perangkat: %1$s</string>
+
+    <!-- Scan Device Screen -->
+    <string name="scan_qr_info">Pindai kode QR pada perangkat atau masukkan ID perangkat secara manual</string>
+    <string name="or_enter_device_id_manually">Atau masukkan ID perangkat secara manual</string>
+    <string name="device_id_hint">ID Perangkat (mis. MC001)</string>
+    <string name="device_id_format_hint">Format: MC diikuti 3 digit angka</string>
+    <string name="scan_qr">Pindai QR</string>
+    <string name="processing">Sedang memproses...</string>
+    <string name="ready_to_scan">Siap untuk memindai</string>
+
+    <!-- Filter Dialog -->
+    <string name="select_devices_to_display">Pilih perangkat yang akan ditampilkan:</string>
+    <string name="all_devices">Semua Perangkat</string>
+    <string name="online_devices">Perangkat Daring</string>
+    <string name="apply_filter">Terapkan Filter</string>
+
+    <!-- Splash Screen -->
+    <string name="app_version_template">Versi 1.0</string>
+    <string name="loading">Memuat...</string>
+
+    <!-- Notification Settings -->
+    <string name="notifications_enabled">Notifikasi berhasil diaktifkan</string>
+    <string name="notifications_disabled">Notifikasi berhasil dinonaktifkan</string>
+
+    <!-- Email -->
+    <string name="support_email_subject">Banyu App Support Request</string>
+
+    <!-- Error Messages -->
+    <string name="error_loading_settings">Gagal memuat pengaturan: %1$s</string>
+    <string name="error_notification_settings">Gagal memperbarui pengaturan notifikasi: %1$s</string>
+    <string name="error_dark_mode_settings">Gagal memperbarui pengaturan mode gelap: %1$s</string>
+    <string name="error_language_update">Gagal memperbarui bahasa: %1$s</string>
+
+    <!-- Language Dialog -->
+    <string name="select_language">Pilih Bahasa</string>
+    <string name="bahasa_indonesia">Bahasa Indonesia</string>
+    <string name="ok">OK</string>
+
+    <string name="notification_permission_title">Izin Notifikasi</string>
+    <string name="notification_permission_message">Banyu memerlukan izin notifikasi untuk mengirimkan pemberitahuan penting tentang perangkat Anda. Tanpa izin ini, Anda mungkin melewatkan peringatan penting.</string>
+    <string name="allow">Izinkan</string>
+    <string name="later">Nanti</string>
+    <string name="important_battery_settings">Pengaturan Baterai Penting</string>
+    <string name="battery_optimization_message">Aplikasi ini memerlukan izin untuk berjalan di latar belakang agar dapat memantau perangkat Anda. Tanpa ini, Anda mungkin melewatkan pemberitahuan penting.</string>
+    <string name="one_more_step">Satu Langkah Lagi</string>
+    <string name="manufacturer_specific_message">Perangkat %1$s Anda mungkin memerlukan pengaturan tambahan untuk memastikan operasi latar belakang yang andal. Apakah Anda ingin mengonfigurasi pengaturan ini sekarang?</string>
+    <string name="configure">Konfigurasi</string>
+
+    <!-- Notifiaction Fragment -->
+    <string name="unknown_time">Waktu tidak diketahui</string>
+    <string name="error_refreshing_unread_count">Gagal memperbarui jumlah notifikasi belum dibaca</string>
+    <string name="error_marking_notification_read">Gagal menandai notifikasi sudah dibaca</string>
+    <string name="no_notifications_to_mark">Tidak ada notifikasi untuk ditandai sudah dibaca</string>
+    <string name="error_marking_all_notifications_read">Gagal menandai semua notifikasi sudah dibaca</string>
+    <string name="all_notifications_marked_read">Semua notifikasi ditandai sudah dibaca</string>
+    <string name="notification_marked_read">Notifikasi ditandai sudah dibaca</string>
+    <string name="notification_dismissed">Notifikasi ditutup</string>
+    <string name="error_loading_notifications">Gagal memuat notifikasi</string>
+    <string name="error_marking_notification">Gagal menandai notifikasi sudah dibaca</string>
+    <string name="error_marking_all_notifications">Gagal menandai semua notifikasi sudah dibaca</string>
+    <string name="error_dismissing_notification">Gagal memberhentikan notifikasi</string>
+    <string name="no_notifications">Tidak ada notifikasi</string>
+    <string name="mark_all_as_read">Tandai semua sudah dibaca</string>
+    <string name="notification_will_appear">Anda akan menerima notifikasi saat parameter kualitas air tidak normal</string>
+    <string name="delete_notification_title">Hapus Notifikasi</string>
+    <string name="delete_notification_message">Notifikasi ini akan dihapus secara permanen dan tidak dapat dikembalikan. Lanjutkan?</string>
+    <string name="delete">Hapus</string>
+
+    <!-- Configure Device Fragment -->
+    <string name="registering_device">Mendaftarkan perangkat...</string>
+    <string name="registration_failed">Gagal mendaftarkan perangkat</string>
+    <string name="enter_device_name_error">Silakan masukkan nama perangkat</string>
+    <string name="enter_location_error">Silakan masukkan lokasi</string>
+
+    <!-- Scan Device Fragment -->
+    <string name="camera_permission_required">Izin kamera diperlukan untuk memindai QR code</string>
+    <string name="qr_scan_error">Terjadi kesalahan saat memindai: %1$s</string>
+    <string name="device_found">Perangkat ditemukan: %1$s</string>
+    <string name="unknown_qr_code">Kode QR tidak diketahui</string>
+    <string name="invalid_qr_format">QR code tidak valid. Format ID: MC001</string>
+    <string name="checking_device">Memeriksa perangkat...</string>
+    <string name="enter_device_id_error">Masukkan ID perangkat</string>
+    <string name="invalid_device_id_format">Format ID perangkat tidak valid</string>
+    <string name="checking_device_with_id">Memeriksa perangkat: %1$s</string>
+    <string name="error_loading_devices_list">Gagal memuat daftar perangkat: %1$s</string>
+    <string name="device_id_not_registered">ID Perangkat %1$s tidak terdaftar dalam sistem</string>
+    <string name="login_required_to_add_device">Anda harus login untuk menambahkan perangkat</string>
+    <string name="device_already_owned_by_you">Anda sudah memiliki perangkat ini</string>
+    <string name="device_already_registered">Perangkat ini sudah terdaftar di akun lain</string>
+    <string name="error_checking_device">Terjadi kesalahan saat memeriksa perangkat: %1$s</string>
+    <string name="device_link_failed">Gagal menghubungkan perangkat: %1$s</string>
+    <string name="device_link_error">Terjadi kesalahan: %1$s</string>
+    <string name="wifi_config_saved">Konfigurasi WiFi disimpan. Perangkat akan restart...</string>
+
+    <!-- Device Adapter Formats -->
+    <string name="temperature_format">%.1f°C</string>
+    <string name="ph_format">%.1f</string>
+    <string name="tds_format">%d</string>
+    <string name="last_updated_format">Terakhir diperbarui: %1$s</string>
+    <string name="no_data_dash">-</string>
+    <string name="no_data_temperature">-°C</string>
+    <string name="no_data_available">Tidak ada data</string>
+
+    <!-- item notificatio-->
+    <string name="notification_icon">Ikon notifikasi</string>
+    <string name="temperature_alert">Peringatan Suhu</string>
+    <string name="temperature_too_high_message">Suhu terlalu tinggi (%.2f°C)</string>
+    <string name="relative_time_format">%s lalu</string>
+    <string name="dismiss_notification">Tutup notifikasi</string>
+
+    <!-- Terms of Service -->
+    <string name="terms_of_service">Syarat dan Ketentuan</string>
+    <string name="last_updated_tos">Terakhir diperbarui: 1 Januari 2024</string>
+    <string name="tos_introduction">Selamat datang di Aplikasi Banyu. Syarat dan Ketentuan ("Ketentuan") ini mengatur penggunaan Anda atas aplikasi mobile dan layanan kami. Dengan mengakses atau menggunakan aplikasi kami, Anda setuju untuk terikat oleh Ketentuan ini.</string>
+    <string name="tos_section_1_title"> Penerimaan Ketentuan</string>
+    <string name="tos_section_1_content">Dengan mengunduh, menginstal, mengakses, atau menggunakan aplikasi ini, Anda mengakui bahwa Anda telah membaca, memahami, dan setuju untuk terikat oleh Ketentuan ini. Jika Anda tidak setuju dengan Ketentuan ini, harap jangan gunakan aplikasi kami.</string>
+    <string name="tos_section_2_title"> Deskripsi Layanan</string>
+    <string name="tos_section_2_content">Aplikasi Banyu adalah sistem pemantauan air yang memungkinkan pengguna memantau parameter kualitas air seperti suhu, pH, dan TDS (Total Dissolved Solids) melalui perangkat IoT yang terhubung. Aplikasi ini menyediakan fitur pemantauan real-time, peringatan, dan visualisasi data.</string>
+    <string name="tos_section_3_title"> Akun Pengguna dan Data</string>
+    <string name="tos_section_3_content">Anda dapat mengakses aplikasi menggunakan akun Google Anda. Dengan menggunakan login Google, Anda bertanggung jawab untuk menjaga kerahasiaan akun Google Anda dan semua aktivitas yang terjadi saat menggunakan aplikasi. Kami hanya akan mengakses informasi dasar yang diperlukan dari akun Google Anda sesuai dengan izin yang telah Anda berikan.</string>
+    <string name="tos_section_4_title"> Privasi dan Perlindungan Data</string>
+    <string name="tos_section_4_content">Privasi Anda penting bagi kami. Kebijakan Privasi kami menjelaskan bagaimana kami mengumpulkan, menggunakan, dan melindungi informasi Anda saat Anda menggunakan aplikasi kami. Dengan menggunakan layanan kami, Anda setuju dengan pengumpulan dan penggunaan informasi sesuai dengan Kebijakan Privasi kami.</string>
+    <string name="tos_section_5_title"> Batasan Tanggung Jawab</string>
+    <string name="tos_section_5_content">Sejauh diizinkan oleh hukum, dalam keadaan apa pun Aplikasi Banyu tidak akan bertanggung jawab atas kerusakan tidak langsung, insidental, khusus, konsekuensial, atau hukuman, termasuk namun tidak terbatas pada kehilangan keuntungan, data, atau kerugian tidak berwujud lainnya yang diakibatkan oleh penggunaan aplikasi Anda.</string>
+    <string name="tos_contact_title">Informasi Kontak</string>
+    <string name="tos_contact_content">Jika Anda memiliki pertanyaan tentang Syarat dan Ketentuan ini, silakan hubungi kami di: support@banyuapp.com</string>
+
+    <!-- Privacy Policy -->
+    <string name="privacy_policy">Kebijakan Privasi</string>
+    <string name="introduction">Pendahuluan</string>
+    <string name="last_updated_privacy">Terakhir diperbarui: 1 Januari 2024</string>
+    <string name="privacy_introduction">Kebijakan Privasi ini menjelaskan bagaimana Aplikasi Banyu mengumpulkan, menggunakan, dan melindungi informasi pribadi Anda saat Anda menggunakan aplikasi mobile kami. Kami berkomitmen untuk melindungi privasi Anda dan memastikan keamanan data pribadi Anda.</string>
+    <string name="privacy_section_1_title"> Informasi yang Kami Kumpulkan</string>
+    <string name="privacy_section_1_content">Kami mengumpulkan informasi yang Anda berikan langsung kepada kami, seperti saat Anda membuat akun, masuk dengan Google, atau menghubungi kami untuk dukungan. Ini mungkin termasuk nama, alamat email, dan informasi profil Anda. Kami juga mengumpulkan data kualitas air dari perangkat yang terhubung.</string>
+    <string name="privacy_section_2_title"> Cara Kami Menggunakan Informasi Anda</string>
+    <string name="privacy_section_2_content">Kami menggunakan informasi yang kami kumpulkan untuk menyediakan, memelihara, dan meningkatkan layanan kami untuk memproses transaksi, untuk mengirim pemberitahuan teknis, pembaruan, dan untuk berkomunikasi dengan Anda tentang produk, layanan, dan penawaran promosi.</string>
+    <string name="privacy_section_3_title"> Penyimpanan dan Keamanan Data</string>
+    <string name="privacy_section_3_content">Kami menerapkan langkah-langkah teknis dan organisasi yang sesuai untuk melindungi data pribadi Anda dari akses, perubahan, pengungkapan, atau penghancuran yang tidak sah. Kami menggunakan server yang aman dan teknologi enkripsi untuk melindungi informasi Anda.</string>
+    <string name="privacy_section_4_title"> Berbagi Data</string>
+    <string name="privacy_section_4_content">Kami tidak menjual, memperdagangkan, atau mentransfer informasi pribadi Anda kepada pihak ketiga tanpa persetujuan Anda, kecuali seperti yang dijelaskan dalam Kebijakan Privasi ini. Kami dapat membagikan informasi Anda dengan penyedia layanan terpercaya yang membantu kami mengoperasikan aplikasi kami.</string>
+    <string name="privacy_section_5_title"> Hak Anda</string>
+    <string name="privacy_section_5_content">Anda memiliki hak untuk mengakses, memperbarui, atau menghapus informasi pribadi Anda. Anda dapat mengelola pengaturan akun Anda dalam aplikasi atau menghubungi kami secara langsung untuk bantuan dengan hak data Anda.</string>
+    <string name="privacy_section_6_title"> Perubahan pada Kebijakan Ini</string>
+    <string name="privacy_section_6_content">Kami dapat memperbarui Kebijakan Privasi ini dari waktu ke waktu. Kami akan memberi tahu Anda tentang perubahan apa pun dengan memposting Kebijakan Privasi baru dalam aplikasi dan memperbarui tanggal "Terakhir diperbarui".</string>
+    <string name="privacy_contact_title">Informasi Kontak</string>
+    <string name="privacy_contact_content">Jika Anda memiliki pertanyaan tentang Kebijakan Privasi ini, silakan hubungi kami di: privacy@banyuapp.com</string>
+
+    <!-- Notification Channel Names -->
+    <string name="water_quality_alerts_channel_name">Peringatan Kualitas Air</string>
+    <string name="water_quality_alerts_channel_description">Notifikasi untuk peringatan parameter kualitas air</string>
+    <string name="fcm_notifications_channel_name">Notifikasi BanyuWaterGuard</string>
+    <string name="fcm_notifications_channel_description">Notifikasi cloud untuk kualitas air</string>
+    <string name="water_quality_predictions_channel_name">Prediksi Kualitas Air</string>
+    <string name="water_quality_predictions_channel_description">Prediksi kualitas air otomatis</string>
+
+    <!-- Alert Notifications -->
+    <string name="water_quality_alert_title">Peringatan Kualitas Air</string>
+    <string name="alert_notification_content">%1$s: Nilai %2$s sebesar %3$.2f berada di luar rentang yang dapat diterima</string>
+    <string name="alert_notification_big_text">%1$s: Nilai %2$s adalah %3$.2f, yang berada di luar rentang yang dapat diterima %4$.2f - %5$.2f</string>
+    <string name="temperature_too_high">tinggi</string>
+    <string name="temperature_too_low">rendah</string>
+    <string name="temperature_notification_message">Suhu air terlalu %1$s (%2$s°C)</string>
+    <string name="ph_too_high">tinggi</string>
+    <string name="ph_too_low">rendah</string>
+    <string name="ph_notification_message">pH air terlalu %1$s (%2$s)</string>
+    <string name="tds_too_high">tinggi</string>
+    <string name="tds_too_low">rendah</string>
+    <string name="tds_notification_message">TDS air terlalu %1$s (%2$s ppm)</string>
+
+    <!-- FCM Notifications -->
+    <string name="new_notification_message">Anda memiliki notifikasi baru</string>
+    <string name="unknown_parameter">Tidak Diketahui</string>
+    <string name="your_device">Perangkat Anda</string>
+    <string name="water_quality_parameter">kualitas air</string>
+    <string name="upcoming_hours">jam mendatang</string>
+    <string name="fcm_alert_message">%1$s: Nilai %2$s sebesar %3$.2f berada di luar rentang yang dapat diterima</string>
+    <string name="fcm_prediction_message">Prediksi untuk %1$s: %2$s mungkin berubah dalam %3$s</string>
+    <string name="water_temperature">Suhu Air</string>
+    <string name="water_ph">pH Air</string>
+    <string name="water_tds">TDS Air</string>
+    <string name="temperature_too_low_message">Suhu air terlalu rendah (%.1f°C)</string>
+    <string name="temperature_normal_message">Suhu air: %.1f°C</string>
+    <string name="ph_too_low_message">pH air terlalu rendah (%.1f)</string>
+    <string name="ph_too_high_message">pH air terlalu tinggi (%.1f)</string>
+    <string name="ph_normal_message">pH air: %.1f</string>
+    <string name="tds_too_low_message">TDS air terlalu rendah (%d ppm)</string>
+    <string name="tds_too_high_message">TDS air terlalu tinggi (%d ppm)</string>
+    <string name="tds_normal_message">TDS air: %d ppm</string>
+    <string name="parameter_too_low_message">%1$s: %2$.1f (terlalu rendah)</string>
+    <string name="parameter_too_high_message">%1$s: %2$.1f (terlalu tinggi)</string>
+    <string name="parameter_normal_message">%1$s: %2$.1f</string>
+    <string name="temperature_value_format">%.1f°C</string>
+    <string name="ph_value_format">%.1f</string>
+    <string name="tds_value_format">%d ppm</string>
+    <string name="status_too_low">Terlalu Rendah</string>
+    <string name="status_too_high">Terlalu Tinggi</string>
+    <string name="status_normal">Normal</string>
+    <string name="water_quality_prediction_title">Prediksi Kualitas Air</string>
+    <string name="prediction_notification_content">Prediksi untuk %1$s pada %2$s</string>
+    <string name="prediction_notification_big_title">Prediksi untuk %1$s pada %2$s</string>
+    <string name="temperature_prediction">Suhu: %1$s°C</string>
+    <string name="ph_prediction">pH: %1$s</string>
+    <string name="tds_prediction">TDS: %1$d ppm</string>
+    <string name="device_with_id">Perangkat %1$s</string>
+    <string name="not_available">Tidak Tersedia</string>
+    <string name="view_details">Lihat Detail</string>
+    <string name="notification_channel_name">Peringatan Kualitas Air</string>
+    <string name="notification_channel_description">Notifikasi untuk parameter kualitas air</string>
+    <string name="mcu_wifi_detected_but_not_found">MCU WiFi terdeteksi tetapi tidak ditemukan dalam scan terbaru. Coba lagi?</string>
+    <string name="cannot_open_settings">Tidak dapat membuka pengaturan WiFi</string>
+    <string name="try_again">Coba Lagi</string>
+
+    <!-- WebView Fragment Messages -->
+    <string name="wifi_configuration_submitted">Konfigurasi WiFi telah dikirim</string>
+    <string name="device_connecting_wifi">Perangkat sedang terhubung ke WiFi...</string>
+    <string name="wifi_configuration_failed">Konfigurasi WiFi gagal</string>
+    <string name="wifi_configuration_successful">Perangkat berhasil terhubung ke WiFi!</string>
+    <string name="wifi_configuration_timeout">Konfigurasi WiFi timeout. Periksa kredensial Anda.</string>
+    <string name="configuration_in_progress_wait">Konfigurasi sedang berlangsung, harap tunggu...</string>
+    <string name="connection_failed">Gagal terhubung ke perangkat</string>
+    <string name="page_not_found">Halaman tidak ditemukan di perangkat</string>
+    <string name="connecting">Menghubungkan...</string>
+    <string name="connected">Terhubung</string>
+    <string name="failed">Gagal</string>
+    <string name="timeout">Timeout</string>
+    <string name="progress_scanning">Memindai perangkat...</string>
+    <string name="progress_connecting">Menghubungkan ke perangkat...</string>
+    <string name="progress_configuring">Mengkonfigurasi WiFi...</string>
+    <string name="progress_verifying">Memverifikasi koneksi...</string>
+    <string name="progress_complete">Konfigurasi selesai!</string>
+    <string name="invalid_ip_address">IP Address tidak valid</string>
+    <string name="configuring_wifi">Mengatur WiFi…</string>
+    <string name="device_restarting">Device akan direstart…</string>
+    <string name="returning_to_device_details">Kembali ke device details. Device akan online sebentar lagi.</string>
+    <string name="configuration_may_have_failed">Konfigurasi mungkin gagal. Silakan coba lagi.</string>
+    <string name="device_connected_to_wifi">Device telah terhubung ke WiFi dan keluar dari mode setup.</string>
+    <string name="connection_timeout">Koneksi timeout. Device mungkin sudah terhubung ke WiFi.</string>
+    <string name="webview_load_error">Error memuat halaman: %1$s</string>
+    <string name="server_error_500">Server error (500). Device mungkin sedang restart.</string>
+    <string name="http_error">HTTP Error: %1$d %2$s</string>
+    <string name="connecting_to_device">Terhubung ke device: %1$s</string>
+
+    <!-- About App Activity -->
+    <string name="about_app">Tentang Aplikasi</string>
+    <string name="app_icon">Ikon Aplikasi</string>
+    <string name="app_description">Sistem monitoring kualitas air yang dirancang khusus untuk budidaya ikan mas dengan teknologi pemantauan pH, suhu, dan Total Dissolved Solids (TDS) yang komprehensif dan akurat.\n\nAplikasi ini dilengkapi dengan fitur pelacakan data real-time, analisis prediktif cerdas, sistem notifikasi otomatis, dan antarmuka yang mudah digunakan untuk semua jenis kolam ikan dan sistem akuakultur modern.\n\nDengan teknologi sensor terdepan, Banyu membantu petani ikan mengoptimalkan kualitas air, meningkatkan produktivitas budidaya, mengurangi risiko kematian ikan, dan memaksimalkan hasil panen melalui monitoring yang berkelanjutan dan data-driven insights yang dapat diandalkan.</string>
+    <string name="developer_info">Informasi Pengembang</string>
+    <string name="features">Fitur Utama</string>
+    <string name="developer_team">Dikembangkan oleh Fajar Adhitia Suwandhi</string>
+    <string name="copyright_text">© 2025 Aplikasi Banyu</string>
+    <string name="app_features">• Monitoring real-time\n• Integrasi dengan IoT\n• Sistem prediksi cerdas\n• Antarmuka yang mudah digunakan\n• Dukungan multi-perangkat\n• Dukungan multi-bahasa\n• Tema mode gelap</string>
+    <string name="error_cannot_open_about_app">Tidak dapat membuka Tentang Aplikasi</string>
+
+    <string name="close">Tutup</string>
+    <string name="current_value">Nilai saat ini</string>
+    <string name="status">Status</string>
+    <string name="safe_range">Batas aman</string>
+    <string name="explanation">Penjelasan</string>
+    <string name="explain_temp_low">Suhu terlalu rendah dapat menurunkan metabolisme dan meningkatkan stres pada ikan.</string>
+    <string name="explain_temp_high">Suhu terlalu tinggi dapat menurunkan kadar oksigen terlarut dan menyebabkan stres atau kematian ikan.</string>
+    <string name="explain_temp_normal">Suhu berada dalam rentang aman untuk aktivitas ikan.</string>
+    <string name="explain_ph_low">pH terlalu rendah (asam) dapat merusak insang ikan dan menurunkan nafsu makan.</string>
+    <string name="explain_ph_high">pH terlalu tinggi (basa) dapat mengiritasi jaringan ikan dan meningkatkan toksisitas amonia.</string>
+    <string name="explain_ph_normal">pH berada dalam rentang aman untuk pertumbuhan ikan.</string>
+    <string name="explain_tds_low">TDS terlalu rendah menandakan rendahnya kandungan mineral atau ion penting dalam air.</string>
+    <string name="explain_tds_high">TDS terlalu tinggi menandakan akumulasi zat terlarut; lakukan penggantian air atau filtrasi.</string>
+    <string name="explain_tds_normal">TDS berada dalam rentang aman untuk kualitas air kolam.</string>
+    <string name="explain_generic_low">Nilai %1$s terlalu rendah.</string>
+    <string name="explain_generic_high">Nilai %1$s terlalu tinggi.</string>
+    <string name="explain_generic_normal">Nilai %1$s berada dalam rentang aman.</string>
+    <string name="detail_explain_low_format">Nilai saat ini %1$s lebih rendah dari batas aman minimum %2$s.\n%3$s</string>
+    <string name="detail_explain_high_format">Nilai saat ini %1$s lebih tinggi dari batas aman maksimum %2$s.\n%3$s</string>
+    <string name="detail_explain_normal_format">Nilai saat ini %1$s berada di antara %2$s dan %3$s.\n%4$s</string>
+
+</resources>

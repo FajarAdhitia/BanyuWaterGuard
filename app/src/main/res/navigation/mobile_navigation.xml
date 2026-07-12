@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/mobile_navigation"
+    app:startDestination="@id/navigation_profile">
+
+    <fragment
+        android:id="@+id/navigation_home"
+        android:name="com.example.banyuapplication.ui.home.HomeFragment"
+        android:label="@string/title_home"
+        tools:layout="@layout/fragment_home">
+        <action
+            android:id="@+id/action_navigation_home_to_deviceDetailFragment"
+            app:destination="@id/deviceDetailFragment" />
+        <action
+            android:id="@+id/action_navigation_home_to_scanDeviceFragment"
+            app:destination="@id/scanDeviceFragment" />
+        <action
+            android:id="@+id/action_navigation_home_to_navigation_notification"
+            app:destination="@id/navigation_notification"/>
+    </fragment>
+
+    <fragment
+        android:id="@+id/navigation_profile"
+        android:name="com.example.banyuapplication.ui.profile.ProfileFragment"
+        android:label="@string/title_profile"
+        tools:layout="@layout/fragment_profile" />
+
+    <fragment
+        android:id="@+id/navigation_settings"
+        android:name="com.example.banyuapplication.ui.settings.SettingsFragment"
+        android:label="@string/title_settings"
+        tools:layout="@layout/fragment_settings" />
+
+    <fragment
+        android:id="@+id/navigation_notification"
+        android:name="com.example.banyuapplication.ui.notification.NotificationFragment"
+        android:label="@string/title_notifications"
+        tools:layout="@layout/fragment_notification">
+        <argument
+            android:name="notificationId"
+            app:argType="string"
+            android:defaultValue="" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/deviceDetailFragment"
+        android:name="com.example.banyuapplication.ui.device.DeviceDetailFragment"
+        android:label="@string/title_device_detail"
+        tools:layout="@layout/fragment_device_detail">
+        <argument
+            android:name="deviceId"
+            app:argType="string" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/scanDeviceFragment"
+        android:name="com.example.banyuapplication.ui.devicesetup.ScanDeviceFragment"
+        android:label="@string/title_scan_device"
+        tools:layout="@layout/fragment_scan_device">
+        <action
+            android:id="@+id/action_scanDeviceFragment_to_configureDeviceFragment"
+            app:destination="@id/configureDeviceFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/configureDeviceFragment"
+        android:name="com.example.banyuapplication.ui.devicesetup.ConfigureDeviceFragment"
+        android:label="@string/title_configure_device"
+        tools:layout="@layout/fragment_configure_device">
+        <argument
+            android:name="deviceId"
+            app:argType="string" />
+        <action
+            android:id="@+id/action_configureDeviceFragment_to_navigation_home"
+            app:destination="@id/navigation_home"
+            app:popUpTo="@id/navigation_home"
+            app:popUpToInclusive="true" />
+    </fragment>
+
+
+</navigation>

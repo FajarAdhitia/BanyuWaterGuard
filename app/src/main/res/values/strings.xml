@@ -1,0 +1,489 @@
+<resources>
+    <string name="app_name">Banyu</string>
+    <string name="title_home">Banyu</string>
+    <string name="title_dashboard">Dashboard</string>
+    <string name="title_notifications">Notifications</string>
+    <string name="title_profile">Profile</string>
+    <string name="title_settings">Settings</string>
+    <string name="unknown">Unknown</string>
+    <!-- Device status -->
+    <string name="online">Online</string>
+    <string name="offline">Offline</string>
+    <string name="notifications">Notification</string>
+
+    <!-- WiFi Configuration -->
+    <string name="configure_wifi">Configure WiFi</string>
+    <string name="search_for_device">Search for Device</string>
+
+    <!-- Buttons and navigation -->
+    <string name="refresh">Refresh</string>
+    <string name="back">Back</string>
+    <string name="release_device">Release Device</string>
+    <string name="cancel">Cancel</string>
+    <string name="sign_out_confirmation">Are you sure you want to sign out?</string>
+    <string name="yes">Yes</string>
+
+    <!-- Device detail view -->
+    <string name="temperature">Temperature</string>
+    <string name="last_updated">Last updated: %1$s</string>
+
+    <!-- Confirmation messages -->
+    <string name="release_confirmation_title">Release Device</string>
+    <string name="release_confirmation_message">Are you sure you want to release \'%1$s\' from your account? You will not be able to monitor this device until you reconnect it.</string>
+    <string name="device_released">Device successfully released</string>
+
+    <!-- Information messages -->
+    <string name="searching_ap_mode">Searching for devices in AP mode…</string>
+    <string name="status_refreshed">Status updated</string>
+
+    <!-- Error messages -->
+    <string name="error_chart_display">Error displaying chart: %1$s</string>
+    <string name="not_enough_data">Not enough data for prediction. At least 8 data points required.</string>
+    <string name="error_prediction">Error generating prediction: %1$s</string>
+    <string name="user_not_authenticated">User not authenticated</string>
+    <string name="device_not_found">Device not found in database</string>
+    <string name="empty_device_id">Cannot save history: DeviceId is empty</string>
+
+    <string name="hello_blank_fragment">Hello blank fragment</string>
+    <string name="title_device_detail">Device Detail</string>
+    <string name="title_scan_device">Scan Device</string>
+    <string name="title_wifi_setup">WiFi Setup</string>
+    <string name="add_device">Add </string>
+    <string name="no_devices">No Connected Devices</string>
+    <string name="sign_in_required">Sign In Required</string>
+    <string name="sign_in_with_google">Sign In with Google</string>
+
+    <string name="user_photo">User photo</string>
+    <string name="account_info">Account Information</string>
+    <string name="account_type_google">Google Account</string>
+    <string name="login_benefit_message">Sign in to manage your BanyuWaterGuard devices, view sensor data, and receive notifications.</string>
+    <string name="sign_out">Sign Out</string>
+    <string name="default_web_client_id">IPaddress</string>
+
+    <string name="prediction_not_enough_data">Not enough historical data for prediction. At least 8 data points required.</string>
+    <string name="prediction_not_available">No prediction results available yet</string>
+
+    <!-- Status notifications -->
+    <string name="device_offline">Device is offline. Make sure the device is connected to power.</string>
+    <string name="device_no_wifi">Device is active but not connected to WiFi. Click \'Configure WiFi\' to connect.</string>
+    <string name="device_ap_mode">Device is in AP mode. Click \'Configure WiFi\' to connect to a network.</string>
+
+    <!-- Confirmation dialogs -->
+    <string name="unlink_device_title">Release Device</string>
+    <string name="unlink_device_message">Are you sure you want to release \'%1$s\' from your account? You will not be able to monitor this device until you reconnect it.</string>
+    <string name="unlink">Release</string>
+    <string name="device_unlinked">Device successfully released</string>
+
+    <!-- Error messages -->
+    <string name="chart_error">Error displaying chart: %1$s</string>
+    <string name="default_notification_channel_id">1123</string>
+
+    <!-- Home Fragment -->
+    <string name="status_overview">Status Overview</string>
+    <string name="active_devices">Active Devices</string>
+    <string name="my_devices">My Devices</string>
+    <string name="filter_devices">Filter devices</string>
+    <string name="tap_add_device">Tap the + button below to add your first device</string>
+    <string name="loading_timeout">Loading timeout. Please try again.</string>
+    <string name="error_loading_devices">Failed to load devices: %1$s</string>
+    <string name="login_required_devices">You need to log in to view devices</string>
+    <string name="filter_applied">Filter: %1$s</string>
+    <string name="error_refreshing_devices">Failed to refresh device status</string>
+
+    <!-- Device items -->
+    <string name="device_options">Device options</string>
+    <string name="location">Location</string>
+    <string name="ph">p-H</string>
+    <string name="ppm">ppm</string>
+
+
+    <!-- Device detail -->
+    <string name="ap_mode">AP Mode</string>
+    <string name="no_wifi">No WiFi</string>
+    <string name="just_now">just now</string>
+    <string name="minutes_ago">%d minutes ago</string>
+    <string name="hours_ago">%d hours ago</string>
+    <string name="days_ago">%d days ago</string>
+    <string name="last_updated_with_time">Last updated: %1$s (%2$s)</string>
+    <string name="never_updated">Never updated</string>
+    <string name="mcu_wifi_detected">MCU WiFi Detected</string>
+    <string name="mcu_wifi_connect_prompt">MCU WiFi \'%1$s\' was detected but you are not connected. Please connect your device to the MCU WiFi through your WiFi settings to continue configuration.</string>
+    <string name="open_settings">Open Settings</string>
+    <string name="updating_status">Updating status...</string>
+    <string name="detecting_mcu_wifi">Attempting to detect MCU WiFi...</string>
+    <string name="prediction_for_time">Prediction for %1$s (3 hours ahead)</string>
+    <string name="feedback_device_released">Device successfully released</string>
+    <string name="status_updated">Status updated</string>
+    <string name="unknown_error">Unknown error</string>
+    <string name="error_with_message">Error: %1$s</string>
+    <string name="prediction_starting">Starting prediction...</string>
+    <string name="prediction_in_progress">Processing prediction...</string>
+    <string name="prediction_success">Prediction successfully updated</string>
+    <string name="prediction_error">Failed to generate prediction: %1$s</string>
+    <string name="error_loading_history">Failed to load historical data: %1$s</string>
+    <string name="error_refreshing_status">Failed to refresh status</string>
+    <string name="error_unlinking_device">Failed to unlink device: %1$s</string>
+
+    <!-- Additional strings for Profile Fragment -->
+    <string name="statistics">Statistics</string>
+    <string name="devices">Devices</string>
+    <string name="alerts">Alerts</string>
+    <string name="offline_devices">Offline Devices</string>
+    <string name="google_sign_in">Google sign in</string>
+    <string name="join_date">Join date</string>
+    <string name="joined_date_format">Joined: %1$s</string>
+    <string name="terms">Terms</string>
+    <string name="go_to_terms">Go to terms</string>
+    <string name="privacy">Privacy</string>
+    <string name="go_to_privacy">Go to privacy</string>
+    <string name="go_to_notifications">Go to notifications</string>
+    <string name="error_loading_user_profile">Failed to load user profile: %1$s</string>
+    <string name="sign_in_success">Successfully signed in</string>
+    <string name="sign_in_failed">Sign in failed</string>
+    <string name="sign_in_error">Error during sign in: %1$s</string>
+    <string name="error_sign_out">Error during sign out: %1$s</string>
+    <string name="signed_out_successfully">Successfully signed out</string>
+    <string name="notification_permission_required">Notification permission is required for important alerts</string>
+    <string name="error_starting_sign_in">Could not start sign in process: %1$s</string>
+    <string name="sign_in_cancelled">Sign in cancelled by user</string>
+    <string name="network_error">Network error occurred</string>
+    <string name="invalid_account">Invalid account</string>
+    <string name="internal_error">Internal Google Play Services error</string>
+    <string name="developer_error">Configuration error: SHA-1 Delete all BANYU application storage first</string>
+    <string name="sign_in_error_code">Sign in error: code %1$d</string>
+    <string name="location_permission_title">Location Permission Required</string>
+    <string name="location_permission_message">This application needs access to your location to show nearby devices and provide accurate recommendations based on your location.</string>
+    <string name="location_permission_required">Location permission is required for this feature to work properly.</string>
+
+    <!-- Settings Fragment -->
+    <string name="app_settings">App Settings</string>
+    <string name="language">Language</string>
+    <string name="english">English</string>
+    <string name="change_language">Change language</string>
+    <string name="manage_notification_settings">Manage notification settings</string>
+    <string name="dark_mode">Dark Mode</string>
+    <string name="use_dark_theme">Use dark theme</string>
+    <string name="help_and_support">Contact Support</string>
+    <string name="help">Help</string>
+    <string name="help_center">Help Center</string>
+    <string name="go_to_help_center">Go to help center</string>
+    <string name="support">Support</string>
+    <string name="contact_support">Contact Support</string>
+    <string name="about">About</string>
+    <string name="app_version">App Version</string>
+    <string name="language_changed_success">Language successfully changed</string>
+    <string name="error_cannot_open_link">Could not open link</string>
+    <string name="error_cannot_open_email">Could not open email app</string>
+    <string name="error_getting_app_version">Error getting app version</string>
+    <string name="shimmer_visibility_changed">Shimmer visibility changed to: %1$s</string>
+    <string name="error_toggling_shimmer">Error toggling shimmer</string>
+    <string name="error_showing_snackbar">Error showing snackbar: %1$s</string>
+    <string name="error_opening_url">Could not open URL: %1$s</string>
+    <string name="error_launching_email">Could not launch email app</string>
+    <string name="error_loading_settings_log">Error loading settings</string>
+    <string name="error_notification_settings_log">Error updating notification settings</string>
+    <string name="error_dark_mode_settings_log">Error updating dark mode settings</string>
+    <string name="error_language_update_log">Error updating language</string>
+    <string name="please_disable_notifications">Please disable app notifications in system settings</string>
+    <string name="error_cannot_open_settings">Cannot open notification settings. Please open device settings manually.</string>
+    <string name="change_notification_settings">Change notification settings</string>
+
+    <string name="tds">TDS</string>
+    <string name="historical_data">Historical Data</string>
+    <string name="no_historical_data">No historical data yet. Data is saved automatically every 2 minutes.</string>
+    <string name="prediction_title">Prediction</string>
+    <string name="predict_now">PREDICT NOW</string>
+    <string name="current_readings">Current Readings</string>
+
+    <!-- Configure Device Screen -->
+    <string name="title_configure_device">Configure Device</string>
+    <string name="device_id_label">Device ID</string>
+    <string name="configuration_details">Configuration Details</string>
+    <string name="device_name_hint">Device Name (e.g. Fish Pond 1)</string>
+    <string name="configuration_info">Enter a descriptive name and location to easily identify this device in your dashboard.</string>
+    <string name="register_device">Register Device</string>
+    <string name="registration_success">Device successfully registered</string>
+    <string name="registration_error">Error registering device: %1$s</string>
+
+    <!-- Scan Device Screen -->
+    <string name="scan_qr_info">Scan the QR code on the device or enter the device ID manually</string>
+    <string name="or_enter_device_id_manually">Or enter device ID manually</string>
+    <string name="device_id_hint">Device ID (e.g. MC001)</string>
+    <string name="device_id_format_hint">Format: MC followed by 3 digits</string>
+    <string name="scan_qr">Scan QR</string>
+    <string name="processing">Processing...</string>
+    <string name="ready_to_scan">Ready to scan</string>
+
+    <!-- Filter Dialog -->
+    <string name="select_devices_to_display">Select which devices to display:</string>
+    <string name="all_devices">All Devices</string>
+    <string name="online_devices">Online Devices</string>
+    <string name="apply_filter">Apply Filter</string>
+
+    <!-- Splash Screen -->
+    <string name="app_version_template">Version 1.0</string>
+    <string name="loading">Loading...</string>
+
+    <!-- Notification Settings -->
+    <string name="notifications_enabled">Notifications successfully enabled</string>
+    <string name="notifications_disabled">Notifications successfully disabled</string>
+
+    <!-- Email -->
+    <string name="support_email_subject">Banyu App Support Request</string>
+
+    <!-- Error Messages -->
+    <string name="error_loading_settings">Failed to load settings: %1$s</string>
+    <string name="error_notification_settings">Failed to update notification settings: %1$s</string>
+    <string name="error_dark_mode_settings">Failed to update dark mode settings: %1$s</string>
+    <string name="error_language_update">Failed to update language: %1$s</string>
+
+    <!-- Language Dialog -->
+    <string name="select_language">Select Language</string>
+    <string name="bahasa_indonesia">Bahasa Indonesia</string>
+    <string name="ok">OK</string>
+
+    <!-- Dialog strings for notification permission -->
+    <string name="notification_permission_title">Notification Permission</string>
+    <string name="notification_permission_message">Banyu needs notification permission to send important alerts about your devices. Without this permission, you may miss critical warnings.</string>
+    <string name="allow">Allow</string>
+    <string name="later">Later</string>
+    <string name="important_battery_settings">Important Battery Settings</string>
+    <string name="battery_optimization_message">This application needs permission to run in the background to monitor your devices. Without this, you may miss important notifications.</string>
+    <string name="one_more_step">One More Step</string>
+    <string name="manufacturer_specific_message">Your %1$s device may require additional settings to ensure reliable background operation. Would you like to configure these settings now?</string>
+    <string name="configure">Configure</string>
+
+    <!-- Notification Fragment -->
+    <string name="unknown_time">Unknown time</string>
+    <string name="error_refreshing_unread_count">Failed to refresh unread count</string>
+    <string name="error_marking_notification_read">Failed to mark notification as read</string>
+    <string name="no_notifications_to_mark">No notifications to mark as read</string>
+    <string name="error_marking_all_notifications_read">Failed to mark all notifications as read</string>
+    <string name="all_notifications_marked_read">All notifications marked as read</string>
+    <string name="notification_marked_read">Notification marked as read</string>
+    <string name="notification_dismissed">Notification dismissed</string>
+
+    <!-- Notification Error Messages -->
+    <string name="error_loading_notifications">Failed to load notifications</string>
+    <string name="error_marking_notification">Failed to mark notification as read</string>
+    <string name="error_marking_all_notifications">Failed to mark all notifications as read</string>
+    <string name="error_dismissing_notification">Failed to dismiss notification</string>
+    <string name="no_notifications">No Notifications</string>
+    <string name="mark_all_as_read">Mark all as read</string>
+    <string name="notification_will_appear">You will receive notifications when water quality parameters are abnormal</string>
+
+    <!-- Configure Device Fragment -->
+    <string name="registering_device">Registering device...</string>
+    <string name="registration_failed">Failed to register device</string>
+    <string name="enter_device_name_error">Please enter a device name</string>
+    <string name="enter_location_error">Please enter a location</string>
+
+    <!-- Scan Device Fragment -->
+    <string name="camera_permission_required">Camera permission is required to scan QR code</string>
+    <string name="qr_scan_error">Error scanning: %1$s</string>
+    <string name="device_found">Device found: %1$s</string>
+    <string name="unknown_qr_code">Unknown QR code</string>
+    <string name="invalid_qr_format">Invalid QR code. ID format: MC001</string>
+    <string name="checking_device">Checking device...</string>
+    <string name="enter_device_id_error">Enter device ID</string>
+    <string name="invalid_device_id_format">Invalid device ID format</string>
+    <string name="checking_device_with_id">Checking device: %1$s</string>
+    <string name="error_loading_devices_list">Failed to load devices list: %1$s</string>
+    <string name="device_id_not_registered">Device ID %1$s is not registered in the system</string>
+    <string name="login_required_to_add_device">You must login to add a device</string>
+    <string name="device_already_owned_by_you">You already own this device</string>
+    <string name="device_already_registered">This device is already registered to another account</string>
+    <string name="error_checking_device">Error checking device: %1$s</string>
+    <string name="device_link_failed">Failed to link device: %1$s</string>
+    <string name="device_link_error">An error occurred: %1$s</string>
+    <string name="wifi_config_saved">WiFi configuration saved. Device will restart...</string>
+    <string name="device_must_be_online_for_prediction">Device must be online to generate predictions</string>
+    <string name="no_recent_prediction">No recent prediction available</string>
+
+    <!-- Device Adapter Formats -->
+    <string name="temperature_format">%.1f°C</string>
+    <string name="ph_format">%.1f</string>
+    <string name="tds_format">%d</string>
+    <string name="last_updated_format">Last updated: %1$s</string>
+    <string name="no_data_dash">-</string>
+    <string name="no_data_temperature">-°C</string>
+    <string name="no_data_available">No data</string>
+
+    <!-- item notificatio-->
+    <string name="notification_icon">Notification icon</string>
+    <string name="temperature_alert">Temperature Alert</string>
+    <string name="temperature_too_high_message">Temperature too high (%.2f°C)</string>
+    <string name="relative_time_format">%s ago</string>
+    <string name="dismiss_notification">Dismiss notification</string>
+
+    <!-- Terms of Service -->
+    <string name="terms_of_service">Terms of Service</string>
+    <string name="last_updated_tos">Last updated: January 1, 2024</string>
+    <string name="tos_introduction">Welcome to Banyu Application. These Terms of Service ("Terms") govern your use of our mobile application and services. By accessing or using our application, you agree to be bound by these Terms.</string>
+    <string name="tos_section_1_title"> Acceptance of Terms</string>
+    <string name="tos_section_1_content">By downloading, installing, accessing, or using this application, you acknowledge that you have read, understood, and agree to be bound by these Terms. If you do not agree to these Terms, please do not use our application.</string>
+    <string name="tos_section_2_title"> Description of Service</string>
+    <string name="tos_section_2_content">Banyu Application is a water monitoring system that allows users to monitor water quality parameters such as temperature, pH, and TDS (Total Dissolved Solids) through connected IoT devices. The application provides real-time monitoring, alerts, and data visualization features.</string>
+    <string name="tos_section_3_title"> User Accounts and Data</string>
+    <string name="tos_section_3_content">You can access the application using your Google account. By using Google sign-in, you are responsible for maintaining the confidentiality of your Google account and all activities that occur while using the app. We will only access the necessary basic information from your Google account in accordance with the permissions you have granted.</string>
+    <string name="tos_section_4_title"> Privacy and Data Protection</string>
+    <string name="tos_section_4_content">Your privacy is important to us. Our Privacy Policy explains how we collect, use, and protect your information when you use our application. By using our service, you agree to the collection and use of information in accordance with our Privacy Policy.</string>
+    <string name="tos_section_5_title"> Limitation of Liability</string>
+    <string name="tos_section_5_content">To the maximum extent permitted by law, in no event shall Banyu Application be liable for any indirect, incidental, special, consequential, or punitive damages, including but not limited to loss of profits, data, or other intangible losses resulting from your use of the application.</string>
+    <string name="tos_contact_title">Contact Information</string>
+    <string name="tos_contact_content">If you have any questions about these Terms of Service, please contact us at: support@banyuapp.com</string>
+
+    <!-- Privacy Policy -->
+    <string name="privacy_policy">Privacy Policy</string>
+    <string name="introduction">Introduction</string>
+    <string name="last_updated_privacy">Last updated: January 1, 2024</string>
+    <string name="privacy_introduction">This Privacy Policy explains how Banyu Application collects, uses, and protects your personal information when you use our mobile application. We are committed to protecting your privacy and ensuring the security of your personal data.</string>
+    <string name="privacy_section_1_title"> Information We Collect</string>
+    <string name="privacy_section_1_content">We collect information you provide directly to us, such as when you create an account, sign in with Google, or contact us for support. This may include your name, email address, and profile information. We also collect water quality data from your connected devices.</string>
+    <string name="privacy_section_2_title"> How We Use Your Information</string>
+    <string name="privacy_section_2_content">We use the information we collect to provide, maintain, and improve our services to process transactions to send technical notices, updates, and to communicate with you about products, services, and promotional offers.</string>
+    <string name="privacy_section_3_title"> Data Storage and Security</string>
+    <string name="privacy_section_3_content">We implement appropriate technical and organizational measures to protect your personal data against unauthorized access, alteration, disclosure, or destruction. We use secure servers and encryption technologies to protect your information.</string>
+    <string name="privacy_section_4_title"> Data Sharing</string>
+    <string name="privacy_section_4_content">We do not sell, trade, or otherwise transfer your personal information to third parties without your consent, except as described in this Privacy Policy. We may share your information with trusted service providers who help us operate our application.</string>
+    <string name="privacy_section_5_title"> Your Rights</string>
+    <string name="privacy_section_5_content">You have the right to access, update, or delete your personal information. You can manage your account settings within the application or contact us directly for assistance with your data rights.</string>
+    <string name="privacy_section_6_title"> Changes to This Policy</string>
+    <string name="privacy_section_6_content">We may update this Privacy Policy from time to time. We will notify you of any changes by posting the new Privacy Policy within the application and updating the "Last updated" date.</string>
+    <string name="privacy_contact_title">Contact Information</string>
+    <string name="privacy_contact_content">If you have any questions about this Privacy Policy, please contact us at: privacy@banyuapp.com</string>
+
+    <!-- Notification Channel Names -->
+    <string name="water_quality_alerts_channel_name">Water Quality Alerts</string>
+    <string name="water_quality_alerts_channel_description">Notifications for water quality parameter alerts</string>
+    <string name="fcm_notifications_channel_name">BanyuWaterGuard Notifications</string>
+    <string name="fcm_notifications_channel_description">Cloud notifications for water quality</string>
+    <string name="water_quality_predictions_channel_name">Water Quality Predictions</string>
+    <string name="water_quality_predictions_channel_description">Automated water quality predictions</string>
+
+    <!-- Alert Notifications -->
+    <string name="water_quality_alert_title">Water Quality Alert</string>
+    <string name="alert_notification_content">%1$s: %2$s value of %3$.2f is outside acceptable range</string>
+    <string name="alert_notification_big_text">%1$s: %2$s value is %3$.2f, which is outside the acceptable range of %4$.2f - %5$.2f</string>
+    <string name="temperature_too_high">high</string>
+    <string name="temperature_too_low">low</string>
+    <string name="temperature_notification_message">Water temperature too %1$s (%2$s°C)</string>
+    <string name="ph_too_high">high</string>
+    <string name="ph_too_low">low</string>
+    <string name="ph_notification_message">Water pH too %1$s (%2$s)</string>
+    <string name="tds_too_high">high</string>
+    <string name="tds_too_low">low</string>
+    <string name="tds_notification_message">Water TDS too %1$s (%2$s ppm)</string>
+    <string name="delete_notification_title">Delete Notification</string>
+    <string name="delete_notification_message">This notification will be permanently deleted and cannot be recovered. Continue?</string>
+    <string name="delete">Delete</string>
+
+    <!-- FCM Notifications -->
+    <string name="new_notification_message">You have a new notification</string>
+    <string name="unknown_parameter">Unknown</string>
+    <string name="your_device">Your device</string>
+    <string name="water_quality_parameter">water quality</string>
+    <string name="upcoming_hours">upcoming hours</string>
+    <string name="fcm_alert_message">%1$s: %2$s value of %3$.2f is outside the acceptable range</string>
+    <string name="fcm_prediction_message">Prediction for %1$s: %2$s may change in the %3$s</string>
+    <string name="water_temperature">Water Temperature</string>
+    <string name="water_ph">Water pH</string>
+    <string name="water_tds">Water TDS</string>
+    <string name="temperature_too_low_message">Water temperature is too low (%.1f°C)</string>
+    <string name="temperature_normal_message">Water temperature: %.1f°C</string>
+    <string name="ph_too_low_message">Water pH is too low (%.1f)</string>
+    <string name="ph_too_high_message">Water pH is too high (%.1f)</string>
+    <string name="ph_normal_message">Water pH: %.1f</string>
+    <string name="tds_too_low_message">Water TDS is too low (%d ppm)</string>
+    <string name="tds_too_high_message">Water TDS is too high (%d ppm)</string>
+    <string name="tds_normal_message">Water TDS: %d ppm</string>
+    <string name="parameter_too_low_message">%1$s: %2$.1f (too low)</string>
+    <string name="parameter_too_high_message">%1$s: %2$.1f (too high)</string>
+    <string name="parameter_normal_message">%1$s: %2$.1f</string>
+    <string name="temperature_value_format">%.1f°C</string>
+    <string name="ph_value_format">%.1f</string>
+    <string name="tds_value_format">%d ppm</string>
+    <string name="status_too_low">Too Low</string>
+    <string name="status_too_high">Too High</string>
+    <string name="status_normal">Normal</string>
+    <string name="notification_channel_name">Water Quality Alerts</string>
+    <string name="notification_channel_description">Notifications for water quality parameters</string>
+
+    <!-- Prediction Notifications -->
+    <string name="water_quality_prediction_title">Water Quality Prediction</string>
+    <string name="prediction_notification_content">Prediction for %1$s at %2$s</string>
+    <string name="prediction_notification_big_title">Prediction for %1$s at %2$s</string>
+    <string name="temperature_prediction">Temperature: %1$s°C</string>
+    <string name="ph_prediction">pH: %1$s</string>
+    <string name="tds_prediction">TDS: %1$d ppm</string>
+    <string name="device_with_id">Device %1$s</string>
+    <string name="not_available">N/A</string>
+    <string name="view_details">View Details</string>
+
+    <string name="mcu_wifi_detected_but_not_found">MCU WiFi detected but not found in recent scan. Try again?</string>
+    <string name="cannot_open_settings">Cannot open WiFi settings</string>
+    <string name="try_again">Try Again</string>
+
+    <!-- WebView Fragment Messages -->
+    <string name="wifi_configuration_submitted">WiFi configuration submitted</string>
+    <string name="device_connecting_wifi">Device is connecting to WiFi...</string>
+    <string name="wifi_configuration_failed">WiFi configuration failed</string>
+    <string name="wifi_configuration_successful">Device successfully connected to WiFi!</string>
+    <string name="wifi_configuration_timeout">WiFi configuration timeout. Please check credentials.</string>
+    <string name="configuration_in_progress_wait">Configuration in progress, please wait...</string>
+    <string name="connection_failed">Failed to connect to device</string>
+    <string name="page_not_found">Page not found on device</string>
+    <string name="connecting">Connecting...</string>
+    <string name="connected">Connected</string>
+    <string name="failed">Failed</string>
+    <string name="timeout">Timeout</string>
+    <string name="progress_scanning">Scanning for device...</string>
+    <string name="progress_connecting">Connecting to device...</string>
+    <string name="progress_configuring">Configuring WiFi...</string>
+    <string name="progress_verifying">Verifying connection...</string>
+    <string name="progress_complete">Configuration complete!</string>
+    <string name="invalid_ip_address">Invalid IP address</string>
+    <string name="configuring_wifi">Configuring WiFi…</string>
+    <string name="device_restarting">Device is restarting…</string>
+    <string name="returning_to_device_details">Returning to device details. Device will be online shortly.</string>
+    <string name="configuration_may_have_failed">Configuration may have failed. Please try again.</string>
+    <string name="device_connected_to_wifi">Device has connected to WiFi and exited setup mode.</string>
+    <string name="connection_timeout">Connection timeout. Device may have already connected to WiFi.</string>
+    <string name="webview_load_error">Webpage load error: %1$s</string>
+    <string name="server_error_500">Server error (500). Device might be restarting.</string>
+    <string name="http_error">HTTP Error: %1$d %2$s</string>
+    <string name="connecting_to_device">Connecting to device: %1$s</string>
+
+    <!-- About App Activity -->
+    <string name="about_app">About App</string>
+    <string name="app_icon">App Icon</string>
+    <string name="app_description">An advanced water quality monitoring system specifically designed for goldfish farming with comprehensive and accurate pH, temperature, and Total Dissolved Solids (TDS) monitoring technology.\n\nThis application is equipped with real-time data tracking features, intelligent predictive analytics, automatic notification systems, and a user-friendly interface for all types of fish ponds and modern aquaculture systems.\n\nWith cutting-edge sensor technology, Banyu helps fish farmers optimize water quality, increase farming productivity, reduce fish mortality risks, and maximize harvest yields through continuous monitoring and reliable data-driven insights.</string>
+    <string name="developer_info">Developer Information</string>
+    <string name="features">Key Features</string>
+    <string name="developer_team">Developed by Fajar Adhitia Suwandhi</string>
+    <string name="copyright_text">© 2025 Banyu Application</string>
+    <string name="app_features">• Real-time monitoring\n• IoT integration\n• Intelligent prediction system\n• User-friendly interface\n• Multi-device support\n• Multi-language support\n• Dark mode theme</string>
+    <string name="error_cannot_open_about_app">Cannot open About App</string>
+
+    <string name="close">Close</string>
+    <string name="current_value">Current Value</string>
+    <string name="status">Status</string>
+    <string name="safe_range">Safe Range</string>
+    <string name="explanation">Explanation</string>
+    <string name="explain_temp_low">Temperature is too low, which can slow fish metabolism and increase stress.</string>
+    <string name="explain_temp_high">Temperature is too high, reducing dissolved oxygen and causing stress or death.</string>
+    <string name="explain_temp_normal">Temperature is within the safe range for fish activity.</string>
+    <string name="explain_ph_low">pH is too low (acidic), which can damage gills and reduce fish appetite.</string>
+    <string name="explain_ph_high">pH is too high (alkaline), which can irritate tissues and increase ammonia toxicity.</string>
+    <string name="explain_ph_normal">pH is within the safe range for fish growth.</string>
+    <string name="explain_tds_low">TDS is too low, indicating a lack of essential minerals or ions in the water.</string>
+    <string name="explain_tds_high">TDS is too high, showing dissolved solids buildup; consider water replacement or filtration.</string>
+    <string name="explain_tds_normal">TDS is within the safe range for pond water quality.</string>
+    <string name="explain_generic_low">The %1$s value is too low.</string>
+    <string name="explain_generic_high">The %1$s value is too high.</string>
+    <string name="explain_generic_normal">The %1$s value is within the safe range.</string>
+    <string name="detail_explain_low_format">The current value of %1$s is lower than the minimum safe limit of %2$s.\n%3$s</string>
+    <string name="detail_explain_high_format">The current value of %1$s is higher than the maximum safe limit of %2$s.\n%3$s</string>
+    <string name="detail_explain_normal_format">The current value of %1$s is between %2$s and %3$s.\n%4$s</string>
+
+</resources>

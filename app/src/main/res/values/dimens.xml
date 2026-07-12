@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="margin_medium">16dp</dimen>
+    <dimen name="padding_medium">12dp</dimen>
+    <dimen name="snackbar_corner_radius">8dp</dimen>
+    <dimen name="snackbar_margin">8dp</dimen>
+    <dimen name="snackbar_padding_horizontal">16dp</dimen>
+    <dimen name="snackbar_padding_vertical">12dp</dimen>
+    <dimen name="snackbar_text_size">14sp</dimen>
+</resources>

@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Primary Theme Colors -->
+    <color name="primary">#3685CF</color>
+    <color name="secondary">#FFFCF1</color>
+    <color name="primary_dark">#1976D2</color>
+    <color name="primary_light">#BBDEFB</color>
+    <color name="accent">#03A9F4</color>
+    <color name="primary_very_light">#D5EEFF</color>
+
+    <!-- Standard Colors -->
+    <color name="white">#FFFFFF</color>
+    <color name="black">#000000</color>
+    <color name="gray">#888888</color>
+    <color name="light_gray">#E0E0E0</color>
+    <color name="transparent">#00000000</color>
+
+    <!-- Status Colors -->
+    <color name="online_green">#4CAF50</color>
+    <color name="offline_red">#F44336</color>
+    <color name="warning_yellow">#FFC107</color>
+    <color name="warning_orange">#FF6D00</color>
+
+    <!-- Sensor Data Colors -->
+    <color name="temperature_color">#FF5722</color>
+    <color name="ph_color">#9C27B0</color>
+    <color name="tds_color">#2196F3</color>
+
+    <!-- Chart Colors -->
+    <color name="chart_line">#03A9F4</color>
+    <color name="chart_grid">#E0E0E0</color>
+    <color name="chart_text">#757575</color>
+
+    <!-- Background Colors -->
+    <color name="background">#F5F5F5</color>
+    <color name="card_background">#FFFFFF</color>
+    <color name="sensor_card_background">#F5F5F5</color>
+
+    <!-- Text Colors -->
+    <color name="text_primary">#212121</color>
+    <color name="text_secondary">#757575</color>
+    <color name="text_hint">#BDBDBD</color>
+
+    <color name="blue_primary">#1E88E5</color>
+    <color name="blue_dark">#0D47A1</color>
+    <color name="blue_light">#E3F2FD</color>
+    <color name="gray_light">#F5F5F5</color>
+
+    <color name="background_light">#F5F7FA</color>
+    <color name="text_tertiary">#9E9E9E</color>
+    <color name="temperature_color_transparent">#40FF5722</color>
+    <color name="ph_color_transparent">#402196F3</color>
+    <color name="tds_color_transparent">#404CAF50</color>
+    <color name="status_checking">#757575</color>
+
+    <color name="shimmer_color">#DDDDDD</color>
+    <color name="shimmer_highlight">#EEEEEE</color>
+    <color name="read_bg">#9CD2FF</color>
+
+    <color name="error_background_light">#FFEBEE</color>
+    <color name="success_background_light">#E8F5E9</color>
+    <color name="warning_background_light">#FFF8E1</color>
+    <color name="feedback_background">#333333</color>
+
+    <color name="snackbar_success">#4CAF50</color>
+    <color name="snackbar_error">#F44336</color>
+    <color name="snackbar_warning">#FF9800</color>
+    <color name="snackbar_info">#2196F3</color>
+
+    <color name="snackbar_success_dark">#388E3C</color>
+    <color name="snackbar_error_dark">#D32F2F</color>
+    <color name="snackbar_warning_dark">#F57C00</color>
+    <color name="snackbar_info_dark">#1976D2</color>
+</resources>

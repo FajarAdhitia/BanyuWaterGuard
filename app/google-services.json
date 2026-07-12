@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "1025361924228",
+    "firebase_url": "https://banyu-app-water-guard-b0fd2-default-rtdb.firebaseio.com",
+    "project_id": "banyu-app-water-guard-b0fd2",
+    "storage_bucket": "banyu-app-water-guard-b0fd2.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1025361924228:android:3e98c87e6b85305a98f2d1",
+        "android_client_info": {
+          "package_name": "com.example.banyuapplication"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "1025361924228-f7bibpq1l2t0pd5ei15j8j6q0h1399pp.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.banyuapplication",
+            "certificate_hash": "017c8077c9c7adfb4fb262c2d0ee3aa25fa13c7f"
+          }
+        },
+        {
+          "client_id": "1025361924228-k8ft6111cuepca24cd6g9v1cntb5ona3.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB5EUn6fqpxHscfOm7v5ZZX8HiKUc3UgI0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "1025361924228-k8ft6111cuepca24cd6g9v1cntb5ona3.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
